@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forrest Gump</title>
+    <style>
+        @font-face {
+            font-family: 'Playfair Display';
+            src: url('fonts/Playfair_Display/PlayfairDisplay-VariableFont_wght.ttf') format('truetype');
+            font-weight: 100 900;
+        }
+        body {
+            margin: 0;
+            padding: 24px;
+            font-family: Arial, sans-serif;
+            background: #e0e9fa;
+            color: #1c1c1c;
+        }
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.8rem, 5vw, 4.2rem);
+            margin-bottom: 0.4em;
+            line-height: 1.05;
+        }
+        h2 {
+            margin: 1.6em 0 0.6em;
+            font-size: 1.45rem;
+            letter-spacing: 0.02em;
+        }
+        .svg-banner {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            flex-wrap: wrap;
+            margin-top: 0.4em;
+        }
+        .svg-banner svg {
+            width: 72px;
+            height: 72px;
+            flex-shrink: 0;
+        }
+        .svg-art {
+            margin-top: 1.2em;
+            background: #fff;
+            border-radius: 18px;
+            padding: 18px;
+            box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+            margin: 1.2em 0 0;
+        }
+        .card {
+            background: #deebf5;
+            border: 1px solid #d8d8d8;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+            display: flex;
+            flex-direction: column;
+        }
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            display: block;
+        }
+        .card p {
+            margin: 16px;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+    <h1>Forrest Gump:
+By Paula Negro Asegurado</h1>
+    
+    
+    
+    <h2>Images </h2>
+    
+   <div class="gallery">
+    <div class="card">
+        <img src="images/bench.jpg" alt="Forrest as a Kid">
+        <p>Format: JPG</p>
+    </div>
+    
+    
+    <div class="card">
+        <img src="images/protest.png" alt="Protest Against Vietnam War">
+        <p>Format: PNG</p>
+    </div>
+    
+    <div class="card">
+        <img src="images/teniente_dan.webp" alt="lieutenant Dan">
+        <p>Format: WebP</p>
+    </div>
+    </div>
+
+    
+
+    <h2>SVG Graphics </h2>
+
+     <div>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="12" r="10" stroke="black" stroke-width="2" stroke-linecap="round"/>
+            <path d="M8 9.05001V8.95001" stroke="black" stroke-width="2" stroke-linecap="round"/>
+            <path d="M16 9.05001V8.95001" stroke="black" stroke-width="2" stroke-linecap="round"/>
+            <path d="M16 14C15.5 15.5 14.2091 17 12 17C9.79086 17 8.5 15.5 8 14" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </div>
+
+    <h2>Sound</h2>
+    <div>
+        <audio controls>
+            <source src="audio/soundtrack.mp3" type="audio/mpeg">
+            Tu navegador no soporta audio HTML5.
+        </audio>
+        </div>
+
+    <h2>Gif Animation </h2>
+
+    <div>
+        <img src="images/forest_running.gif" alt="Forest Running">
+    </div>
+
+    <h2>Video</h2>
+    <div>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/bLvqoHBptjg" title="Forrest Gump Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+    
+    
+</body>
+</html>
